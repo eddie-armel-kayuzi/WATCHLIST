@@ -6,23 +6,73 @@
     <title>Watchlist - My Watchlist</title>
 </head>
 <body>
-    
+    <a href="#main">Skip to main content</a>
     <header>
         <p>My Watchlist</p>
         <nav>
             <a href="index.html">Home</a>
-            <a href="watchlist.html">Watchlist</a>
-            <a href="#watched">Watched</a>
+            <a href="watchlist.html" aria-current="page">Watchlist</a>
+            <a href="watched.html">Watched</a>
             <a href="#favourites">Favourites</a>
             <a href="#addamovie">Add a movie</a>
         </nav>
     </header>
-
+    
+    <main id="main">
     <h1>To watch</h1>
-    <p>The movies waiting for me</p>
+    <p>The movies/tv shows waiting for me</p>
+    <table>
+        <caption>My watchlist, in order of next to watch</caption>
+        <thead>
+            <tr>
+                <th scope = "col">Title</th>
+                <th scope = "col">Year</th>
+                <th scope = "col">Genre</th>
+                <th scope = "col">Length</th>
+                <th scope = "col">Priority</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope = "row">The Fresh Prince of Bel-Air</th>
+                <td>1990</td>
+                <td>Comedy</td>
+                <td>6 seasons, 148 episodes</td>
+                <td>Very High</td>
+            </tr>
+            <tr>
+                <th scope = "row">Game of Thrones</th>
+                <td>2011</td>
+                <td>Fantasy</td>
+                <td>8 seasons, 73 episodes</td>
+                <td>Very High</td>
+            </tr>
+            <tr>
+                <th scope = "row">Snowfall</th>
+                <td>2017</td>
+                <td>Drama</td>
+                <td>6 seasons, 60 episodes</td>
+                <td>High</td>
+            </tr>
+            <tr>
+                <th scope = "row">A Good Day to Die Hard</th>
+                <td>2013</td>
+                <td>Action/Thriller</td>
+                <td>1hr 38min</td>
+                <td>High</td>
+            </tr>
+            <tr>
+                <th scope = "row">Cop Out</th>
+                <td>2010</td>
+                <td>Comedy/Action</td>
+                <td>1hr 47min</td>
+                <td>Medium</td>
+            </tr>
+        </tbody>
+    </table>
 
     <footer>
-        <p>Made by me while learning html</p>
+        <p>Made by me while learning HTML</p>
     </footer>
 </body>
 
